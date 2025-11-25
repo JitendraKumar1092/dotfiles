@@ -1,0 +1,10 @@
+2025-08-01 16:47:13.556 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vsliveshare.vsliveshare' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-08-01 16:47:13.564 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.gather' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-08-01 16:47:13.564 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.vscode-pylance' wants API proposal 'mcpConfigurationProvider' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-08-01 16:47:13.788 [info] Started local extension host with pid 43704.
+2025-08-01 16:47:13.799 [info] Started initializing default profile extensions in extensions installation folder. file:///home/kappi/.vscode/extensions
+2025-08-01 16:47:13.865 [info] ComputeTargetPlatform: linux-x64
+2025-08-01 16:47:13.899 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/kappi/.vscode/extensions
+2025-08-01 16:47:14.019 [info] ChatSessionStore: Migrating 0 chat sessions from storage service to file system
+2025-08-01 16:47:14.197 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-08-01 16:47:16.575 [info] [perf] Render performance baseline is 13ms

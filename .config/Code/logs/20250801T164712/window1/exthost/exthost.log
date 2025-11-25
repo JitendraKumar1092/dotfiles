@@ -1,0 +1,10 @@
+2025-08-01 16:47:14.195 [info] Extension host with pid 43704 started
+2025-08-01 16:47:14.195 [info] Skipping acquiring lock for /home/kappi/.config/Code/User/workspaceStorage/69beaab7a6834277802e5be3a50b5598.
+2025-08-01 16:47:14.253 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-08-01 16:47:14.298 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*'
+2025-08-01 16:47:14.305 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-08-01 16:47:14.356 [info] Eager extensions activated
+2025-08-01 16:47:14.372 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-08-01 16:47:14.374 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-08-01 17:37:07.886 [info] Extension host terminating: renderer closed the MessagePort
+2025-08-01 17:37:07.903 [info] Extension host with pid 43704 exiting with code 0

@@ -1,0 +1,23 @@
+2025-09-11 19:29:01.844 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vsliveshare.vsliveshare' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-09-11 19:29:01.852 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.gather' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-09-11 19:29:01.852 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.vscode-pylance' wants API proposal 'mcpConfigurationProvider' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-09-11 19:29:02.116 [info] Started local extension host with pid 5637.
+2025-09-11 19:29:02.240 [info] ComputeTargetPlatform: linux-x64
+2025-09-11 19:29:02.475 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-09-11 19:29:04.662 [info] [perf] Render performance baseline is 13ms
+2025-09-11 19:35:13.362 [error] spawn truecolor ENOENT: Error: spawn truecolor ENOENT
+    at ChildProcess._handle.onexit (node:internal/child_process:285:19)
+    at onErrorNT (node:internal/child_process:483:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+2025-09-11 19:43:07.358 [warning] [File Watcher (node.js)] Watcher shutdown because watched path got deleted
+2025-09-11 19:43:07.358 [warning] [File Watcher (node.js)] Watcher shutdown because watched path got deleted
+2025-09-11 19:43:07.359 [warning] [File Watcher (node.js)] Watcher shutdown because watched path got deleted
+2025-09-11 19:43:07.360 [warning] [File Watcher (node.js)] Watcher shutdown because watched path got deleted
+2025-09-11 19:43:08.354 [error] [Extension Host] Error: spawn git ENOENT
+	at ChildProcess._handle.onexit (node:internal/child_process:285:19)
+	at onErrorNT (node:internal/child_process:483:16)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+2025-09-11 19:43:08.357 [error] [Extension Host] Error: Unexpected SIGPIPE
+	at process.<anonymous> (file:///nix/store/rddnmmiacvmwakz3xqgck3pdd27cg2lf-vscode-1.101.0/lib/vscode/resources/app/out/bootstrap-fork.js:3:11860)
+	at process.emit (node:events:518:28)
+2025-09-11 19:43:09.359 [error] An unknown error occurred. Please consult the log for more details.

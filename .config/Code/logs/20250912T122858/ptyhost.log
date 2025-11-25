@@ -1,0 +1,4 @@
+2025-09-12 12:28:58.885 [info] Revived process, old id 24e9ca5cc11995a6b2f0cebf885ba334-1 -> new id 1
+2025-09-12 12:28:58.937 [info] Expanding terminal instance, old id 24e9ca5cc11995a6b2f0cebf885ba334-1 -> new id 1
+2025-09-12 12:28:59.261 [warning] Persistent process "1": Process had no disconnect runners but was an orphan
+2025-09-12 12:28:59.261 [info] Persistent process reconnection "1"

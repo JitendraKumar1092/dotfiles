@@ -1,0 +1,26 @@
+2025-09-12 12:28:59.215 [info] Extension host with pid 29455 started
+2025-09-12 12:28:59.215 [info] Skipping acquiring lock for /home/kappi/.config/Code/User/workspaceStorage/24e9ca5cc11995a6b2f0cebf885ba334.
+2025-09-12 12:28:59.350 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-09-12 12:28:59.367 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-09-12 12:28:59.378 [info] ExtensionService#_doActivateExtension jnoortheen.nix-ide, startup: false, activationEvent: 'onLanguage:nix'
+2025-09-12 12:28:59.486 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-09-12 12:28:59.490 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-09-12 12:28:59.520 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-09-12 12:28:59.637 [info] Eager extensions activated
+2025-09-12 12:28:59.665 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-09-12 12:28:59.667 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-09-12 12:45:16.278 [info] Extension host terminating: renderer closed the MessagePort
+2025-09-12 12:45:16.287 [error] TypeError: Cannot read properties of undefined (reading 'dispose')
+	at z4 (/home/kappi/.vscode/extensions/jnoortheen.nix-ide-0.4.22/dist/extension.js:44:45451)
+	at Object.DO (/home/kappi/.vscode/extensions/jnoortheen.nix-ide-0.4.22/dist/extension.js:44:48473)
+	at yY.eb (file:///nix/store/rddnmmiacvmwakz3xqgck3pdd27cg2lf-vscode-1.101.0/lib/vscode/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:124:11724)
+	at file:///nix/store/rddnmmiacvmwakz3xqgck3pdd27cg2lf-vscode-1.101.0/lib/vscode/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:124:9874
+	at Array.map (<anonymous>)
+	at yY.$ (file:///nix/store/rddnmmiacvmwakz3xqgck3pdd27cg2lf-vscode-1.101.0/lib/vscode/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:124:9862)
+	at yY.terminate (file:///nix/store/rddnmmiacvmwakz3xqgck3pdd27cg2lf-vscode-1.101.0/lib/vscode/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:124:10105)
+	at zA.terminate (file:///nix/store/rddnmmiacvmwakz3xqgck3pdd27cg2lf-vscode-1.101.0/lib/vscode/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:126:914)
+	at gs (file:///nix/store/rddnmmiacvmwakz3xqgck3pdd27cg2lf-vscode-1.101.0/lib/vscode/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:361:5228)
+	at MessagePortMain.<anonymous> (file:///nix/store/rddnmmiacvmwakz3xqgck3pdd27cg2lf-vscode-1.101.0/lib/vscode/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:361:1775)
+	at MessagePortMain.emit (node:events:518:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:3073)
+2025-09-12 12:45:16.287 [info] Extension host with pid 29455 exiting with code 0

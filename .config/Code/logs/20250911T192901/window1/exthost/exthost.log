@@ -1,0 +1,34 @@
+2025-09-11 19:29:02.539 [info] Extension host with pid 5637 started
+2025-09-11 19:29:02.539 [info] Skipping acquiring lock for /home/kappi/.config/Code/User/workspaceStorage/69beaab7a6834277802e5be3a50b5598.
+2025-09-11 19:29:02.562 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-09-11 19:29:02.620 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*'
+2025-09-11 19:29:02.627 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-09-11 19:29:02.687 [info] Eager extensions activated
+2025-09-11 19:29:02.688 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-09-11 19:29:02.693 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-09-11 19:29:05.113 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: 'api', root cause: vscode.github
+2025-09-11 19:29:05.199 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-09-11 19:33:31.980 [info] ExtensionService#_doActivateExtension jnoortheen.nix-ide, startup: false, activationEvent: 'onLanguage:nix'
+2025-09-11 19:43:08.353 [error] Error: spawn git ENOENT
+	at ChildProcess._handle.onexit (node:internal/child_process:285:19)
+	at onErrorNT (node:internal/child_process:483:16)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+2025-09-11 19:43:09.357 [error] Error: spawn git ENOENT
+	at ChildProcess._handle.onexit (node:internal/child_process:285:19)
+	at onErrorNT (node:internal/child_process:483:16)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+2025-09-11 19:44:24.063 [info] Extension host terminating: renderer closed the MessagePort
+2025-09-11 19:44:24.073 [error] TypeError: Cannot read properties of undefined (reading 'dispose')
+	at z4 (/home/kappi/.vscode/extensions/jnoortheen.nix-ide-0.4.22/dist/extension.js:44:45451)
+	at Object.DO (/home/kappi/.vscode/extensions/jnoortheen.nix-ide-0.4.22/dist/extension.js:44:48473)
+	at yY.eb (file:///nix/store/rddnmmiacvmwakz3xqgck3pdd27cg2lf-vscode-1.101.0/lib/vscode/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:124:11724)
+	at file:///nix/store/rddnmmiacvmwakz3xqgck3pdd27cg2lf-vscode-1.101.0/lib/vscode/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:124:9874
+	at Array.map (<anonymous>)
+	at yY.$ (file:///nix/store/rddnmmiacvmwakz3xqgck3pdd27cg2lf-vscode-1.101.0/lib/vscode/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:124:9862)
+	at yY.terminate (file:///nix/store/rddnmmiacvmwakz3xqgck3pdd27cg2lf-vscode-1.101.0/lib/vscode/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:124:10105)
+	at zA.terminate (file:///nix/store/rddnmmiacvmwakz3xqgck3pdd27cg2lf-vscode-1.101.0/lib/vscode/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:126:914)
+	at gs (file:///nix/store/rddnmmiacvmwakz3xqgck3pdd27cg2lf-vscode-1.101.0/lib/vscode/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:361:5228)
+	at MessagePortMain.<anonymous> (file:///nix/store/rddnmmiacvmwakz3xqgck3pdd27cg2lf-vscode-1.101.0/lib/vscode/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:361:1775)
+	at MessagePortMain.emit (node:events:518:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:3073)
+2025-09-11 19:44:24.073 [info] Extension host with pid 5637 exiting with code 0

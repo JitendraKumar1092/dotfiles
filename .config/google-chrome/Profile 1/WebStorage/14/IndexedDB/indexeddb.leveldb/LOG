@@ -1,0 +1,17 @@
+2025/09/14-22:25:47.864 cdc Creating DB /home/kappi/.config/google-chrome/Profile 1/WebStorage/14/IndexedDB/indexeddb.leveldb since it was missing.
+2025/09/14-22:25:47.867 cdc Reusing MANIFEST /home/kappi/.config/google-chrome/Profile 1/WebStorage/14/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2025/09/14-22:25:47.872 cea Level-0 table #5: started
+2025/09/14-22:25:47.873 cea Level-0 table #5: 1651 bytes OK
+2025/09/14-22:25:47.874 cea Delete type=0 #3
+2025/09/14-22:25:47.874 cdc Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/09/14-22:26:39.070 cdb Level-0 table #7: started
+2025/09/14-22:26:39.071 cdb Level-0 table #7: 1031 bytes OK
+2025/09/14-22:26:39.073 cdb Delete type=0 #4
+2025/09/14-22:26:39.073 cdb Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/09/14-22:26:39.073 cdb Manual compaction at level-1 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at '\x00\x02\x01\x1f\x03\x00\xf0\x99w\x92\x94yB\x00\x01\x18\x001\x00a\x003\x006\x00b\x007\x00a\x004\x00c\x00d\x008\x007\x009\x00e\x000\x005\x00a\x009\x002\x000\x006\x008\x009\x008' @ 128 : 1
+2025/09/14-22:26:39.073 cdb Compacting 1@1 + 1@2 files
+2025/09/14-22:26:39.075 cdb Generated table #8@1: 26 keys, 749 bytes
+2025/09/14-22:26:39.075 cdb Compacted 1@1 + 1@2 files => 749 bytes
+2025/09/14-22:26:39.076 cdb compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/09/14-22:26:39.076 cdb Delete type=2 #7
+2025/09/14-22:26:39.076 cdb Manual compaction at level-1 from '\x00\x02\x01\x1f\x03\x00\xf0\x99w\x92\x94yB\x00\x01\x18\x001\x00a\x003\x006\x00b\x007\x00a\x004\x00c\x00d\x008\x007\x009\x00e\x000\x005\x00a\x009\x002\x000\x006\x008\x009\x008' @ 128 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)

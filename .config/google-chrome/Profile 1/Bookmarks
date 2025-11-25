@@ -1,0 +1,47 @@
+{
+   "checksum": "6ccbf766a31751a50d9b0edc4eff9e62",
+   "roots": {
+      "bookmark_bar": {
+         "children": [  ],
+         "date_added": "13407853191689568",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Bookmarks bar",
+         "type": "folder"
+      },
+      "other": {
+         "children": [ {
+            "date_added": "13407863388915977",
+            "date_last_used": "0",
+            "guid": "5f8221b5-24a3-4f82-98a2-503f89454231",
+            "id": "5",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Home - Google Drive",
+            "type": "url",
+            "url": "https://drive.google.com/drive/home"
+         } ],
+         "date_added": "13407853191689568",
+         "date_last_used": "0",
+         "date_modified": "13407863388915977",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other bookmarks",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13407853191689568",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile bookmarks",
+         "type": "folder"
+      }
+   },
+   "version": 1
+}

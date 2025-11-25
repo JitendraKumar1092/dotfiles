@@ -1,0 +1,6 @@
+2025/11/17-19:58:39.244 12be Creating DB /home/kappi/.config/google-chrome/Profile 1/IndexedDB/https_docs.google.com_0.indexeddb.leveldb since it was missing.
+2025/11/17-19:58:39.250 12be Reusing MANIFEST /home/kappi/.config/google-chrome/Profile 1/IndexedDB/https_docs.google.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/11/17-20:39:50.904 12bf Level-0 table #5: started
+2025/11/17-20:39:50.906 12bf Level-0 table #5: 8374 bytes OK
+2025/11/17-20:39:50.907 12bf Delete type=0 #3
+2025/11/17-20:39:50.907 12bf Manual compaction at level-0 from (begin) .. (end); will stop at (end)

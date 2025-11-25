@@ -1,0 +1,8 @@
+2025-09-11 19:29:02.313 [info] ComputeTargetPlatform: linux-x64
+2025-09-11 19:32:35.937 [info] ComputeTargetPlatform: linux-x64
+2025-09-11 19:33:17.582 [info] Getting Manifest... jnoortheen.nix-ide
+2025-09-11 19:33:17.685 [info] Installing extension: jnoortheen.nix-ide {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/kappi/.vscode/extensions/extensions.json","path":"/home/kappi/.vscode/extensions/extensions.json","scheme":"vscode-userdata"},"isApplicationScoped":false,"productVersion":{"version":"1.101.0","date":"2025-06-11T15:00:50.123Z"}}
+2025-09-11 19:33:19.319 [info] Extension signature verification result for jnoortheen.nix-ide: Success. Internal Code: 0. Executed: true. Duration: 975ms.
+2025-09-11 19:33:19.336 [info] Extracted extension to file:///home/kappi/.vscode/extensions/jnoortheen.nix-ide-0.4.22: jnoortheen.nix-ide
+2025-09-11 19:33:19.339 [info] Renamed to /home/kappi/.vscode/extensions/jnoortheen.nix-ide-0.4.22
+2025-09-11 19:33:19.352 [info] Extension installed successfully: jnoortheen.nix-ide vscode-userdata:/home/kappi/.vscode/extensions/extensions.json

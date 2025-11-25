@@ -1,0 +1,25 @@
+2025-09-12 12:45:19.813 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vsliveshare.vsliveshare' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-09-12 12:45:19.821 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.gather' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-09-12 12:45:19.821 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.vscode-pylance' wants API proposal 'mcpConfigurationProvider' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-09-12 12:45:19.993 [info] Started local extension host with pid 29972.
+2025-09-12 12:45:20.051 [info] ComputeTargetPlatform: linux-x64
+2025-09-12 12:45:20.774 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-09-12 12:45:22.694 [info] [perf] Render performance baseline is 13ms
+2025-09-12 12:46:28.296 [warning] Settings pattern "GitHub.copilot.manageExtension" doesn't match any settings
+2025-09-12 12:48:16.890 [error] lock() request could not be registered.: InvalidStateError: lock() request could not be registered.
+2025-09-12 12:48:21.720 [error] Error: The editor could not be opened because the file was not found.
+    at jxe.gc (vscode-file://vscode-app/nix/store/rddnmmiacvmwakz3xqgck3pdd27cg2lf-vscode-1.101.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:2510:120026)
+    at async jxe.setInput (vscode-file://vscode-app/nix/store/rddnmmiacvmwakz3xqgck3pdd27cg2lf-vscode-1.101.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:2510:119184)
+    at async f7e.S (vscode-file://vscode-app/nix/store/rddnmmiacvmwakz3xqgck3pdd27cg2lf-vscode-1.101.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:685:19757)
+    at async f7e.L (vscode-file://vscode-app/nix/store/rddnmmiacvmwakz3xqgck3pdd27cg2lf-vscode-1.101.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:685:18312)
+    at async f7e.openEditor (vscode-file://vscode-app/nix/store/rddnmmiacvmwakz3xqgck3pdd27cg2lf-vscode-1.101.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:685:17394)
+    at async vscode-file://vscode-app/nix/store/rddnmmiacvmwakz3xqgck3pdd27cg2lf-vscode-1.101.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:797:23340
+    at async o (vscode-file://vscode-app/nix/store/rddnmmiacvmwakz3xqgck3pdd27cg2lf-vscode-1.101.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:689:44387)
+2025-09-12 12:48:25.825 [error] Error: The editor could not be opened because the file was not found.
+    at jxe.gc (vscode-file://vscode-app/nix/store/rddnmmiacvmwakz3xqgck3pdd27cg2lf-vscode-1.101.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:2510:120026)
+    at async jxe.setInput (vscode-file://vscode-app/nix/store/rddnmmiacvmwakz3xqgck3pdd27cg2lf-vscode-1.101.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:2510:119184)
+    at async f7e.S (vscode-file://vscode-app/nix/store/rddnmmiacvmwakz3xqgck3pdd27cg2lf-vscode-1.101.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:685:19757)
+    at async f7e.L (vscode-file://vscode-app/nix/store/rddnmmiacvmwakz3xqgck3pdd27cg2lf-vscode-1.101.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:685:18312)
+    at async f7e.openEditor (vscode-file://vscode-app/nix/store/rddnmmiacvmwakz3xqgck3pdd27cg2lf-vscode-1.101.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:685:17394)
+    at async vscode-file://vscode-app/nix/store/rddnmmiacvmwakz3xqgck3pdd27cg2lf-vscode-1.101.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:797:23340
+    at async o (vscode-file://vscode-app/nix/store/rddnmmiacvmwakz3xqgck3pdd27cg2lf-vscode-1.101.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:689:44387)

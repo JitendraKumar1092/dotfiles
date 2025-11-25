@@ -1,0 +1,26 @@
+2025/07/30-16:14:02.030 634 Reusing MANIFEST /home/kappi/.config/Slack/IndexedDB/https_app.slack.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/07/30-16:14:02.030 634 Recovering log #6
+2025/07/30-16:14:02.031 634 Reusing old log /home/kappi/.config/Slack/IndexedDB/https_app.slack.com_0.indexeddb.leveldb/000006.log 
+2025/07/30-16:14:02.103 634 Level-0 table #11: started
+2025/07/30-16:14:02.104 634 Level-0 table #11: 6290 bytes OK
+2025/07/30-16:14:02.105 634 Delete type=0 #6
+2025/07/30-16:14:02.105 634 Manual compaction at level-0 from '\x00\x04\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x05\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/07/30-16:14:02.105 634 Manual compaction at level-1 from '\x00\x04\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x05\x00\x00\x00' @ 0 : 0; will stop at '\x00\x05\x01\x02\x01\x17\x00s\x00y\x00n\x00c\x00e\x00r\x00.\x00U\x00s\x00e\x00r\x00/\x00I\x00a\x00I\x009\x00E\x00A\x006\x00b\x00W\x00V\x00e' @ 528 : 1
+2025/07/30-16:14:02.105 634 Compacting 1@1 + 1@2 files
+2025/07/30-16:14:02.106 634 Generated table #12@1: 47 keys, 3008 bytes
+2025/07/30-16:14:02.107 634 Compacted 1@1 + 1@2 files => 3008 bytes
+2025/07/30-16:14:02.108 634 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/07/30-16:14:02.108 634 Delete type=2 #11
+2025/07/30-16:14:02.108 634 Manual compaction at level-1 from '\x00\x05\x01\x02\x01\x17\x00s\x00y\x00n\x00c\x00e\x00r\x00.\x00U\x00s\x00e\x00r\x00/\x00I\x00a\x00I\x009\x00E\x00A\x006\x00b\x00W\x00V\x00e' @ 528 : 1 .. '\x00\x05\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/07/30-16:14:05.465 634 Level-0 table #14: started
+2025/07/30-16:14:05.466 634 Level-0 table #14: 2297 bytes OK
+2025/07/30-16:14:05.467 634 Delete type=0 #10
+2025/07/30-16:14:05.467 634 Delete type=2 #8
+2025/07/30-16:14:05.467 634 Manual compaction at level-0 from '\x00\x05\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/07/30-16:14:05.467 634 Manual compaction at level-1 from '\x00\x05\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at '\x00\x06\x01\x02\x01\x01\x000' @ 628 : 1
+2025/07/30-16:14:05.467 634 Compacting 1@1 + 1@2 files
+2025/07/30-16:14:05.468 634 Generated table #15@1: 38 keys, 999 bytes
+2025/07/30-16:14:05.468 634 Compacted 1@1 + 1@2 files => 999 bytes
+2025/07/30-16:14:05.469 634 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/07/30-16:14:05.469 634 Delete type=2 #14
+2025/07/30-16:14:05.469 634 Manual compaction at level-1 from '\x00\x06\x01\x02\x01\x01\x000' @ 628 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at (end)

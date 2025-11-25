@@ -1,0 +1,1 @@
+2025-09-12 12:27:22.814 [error] Failed to set sticky bit on /tmp/kappi-code-zsh: Error: ENOENT: no such file or directory, chmod '/tmp/kappi-code-zsh'

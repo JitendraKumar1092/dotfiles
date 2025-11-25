@@ -1,0 +1,6 @@
+2025-09-12 12:28:58.438 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vsliveshare.vsliveshare' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-09-12 12:28:58.446 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.gather' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-09-12 12:28:58.446 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.vscode-pylance' wants API proposal 'mcpConfigurationProvider' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-09-12 12:28:58.746 [info] Started local extension host with pid 29455.
+2025-09-12 12:28:58.772 [info] ComputeTargetPlatform: linux-x64
+2025-09-12 12:28:59.648 [info] Settings Sync: Account status changed from uninitialized to unavailable

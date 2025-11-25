@@ -1,0 +1,4 @@
+2025/07/31-19:24:42.600 694c Reusing MANIFEST /home/kappi/.config/Slack/IndexedDB/https_app.slack.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/07/31-19:24:42.600 694c Recovering log #13
+2025/07/31-19:24:42.600 694c Reusing old log /home/kappi/.config/Slack/IndexedDB/https_app.slack.com_0.indexeddb.leveldb/000013.log 
+2025/07/31-19:24:42.600 694c Delete type=2 #12

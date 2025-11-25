@@ -1,0 +1,15 @@
+2025/11/25-14:47:13.873 c9e Reusing MANIFEST /home/kappi/.config/google-chrome/Profile 1/WebStorage/6/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2025/11/25-14:47:13.889 c9e Recovering log #4
+2025/11/25-14:47:13.906 c9e Reusing old log /home/kappi/.config/google-chrome/Profile 1/WebStorage/6/IndexedDB/indexeddb.leveldb/000004.log 
+2025/11/25-14:57:24.110 c8e Level-0 table #8: started
+2025/11/25-14:57:24.113 c8e Level-0 table #8: 52532 bytes OK
+2025/11/25-14:57:24.114 c8e Delete type=0 #4
+2025/11/25-14:57:24.116 c8e Manual compaction at level-0 from (begin) .. (end); will stop at (end)
+2025/11/25-14:57:24.116 c8e Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x03\x01\x1f\x04\x03\x01\x03\x00N\x00E\x00W\x03\x00\x00\x00\x00\x00\x00L@\x03\x00`\x90\xd8\xa4\xabyB\x00\x03\x00\x00\x00\x00\x00\x00$@' @ 997 : 1
+2025/11/25-14:57:24.116 c8e Compacting 1@1 + 1@2 files
+2025/11/25-14:57:24.118 c8e Generated table #9@1: 56 keys, 14148 bytes
+2025/11/25-14:57:24.118 c8e Compacted 1@1 + 1@2 files => 14148 bytes
+2025/11/25-14:57:24.120 c8e compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/11/25-14:57:24.120 c8e Delete type=2 #5
+2025/11/25-14:57:24.120 c8e Delete type=2 #8
+2025/11/25-14:57:24.120 c8e Manual compaction at level-1 from '\x00\x03\x01\x1f\x04\x03\x01\x03\x00N\x00E\x00W\x03\x00\x00\x00\x00\x00\x00L@\x03\x00`\x90\xd8\xa4\xabyB\x00\x03\x00\x00\x00\x00\x00\x00$@' @ 997 : 1 .. (end); will stop at (end)
